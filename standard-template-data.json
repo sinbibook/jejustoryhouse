@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-12-17T03:08:25.232532651Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-12-17T03:08:46.822449584Z",
     "templateType": "trip_g",
     "propertyId": "71c520a9-7821-49ba-9aae-77eee0218f02",
     "homepageId": "01a11f5a-c770-72c9-892c-134ac593224f"
@@ -1265,9 +1265,9 @@
       },
       "theme": {
         "font": {
+          "koMain": null,
           "koSub": null,
-          "enMain": null,
-          "koMain": null
+          "enMain": null
         },
         "color": null
       },
